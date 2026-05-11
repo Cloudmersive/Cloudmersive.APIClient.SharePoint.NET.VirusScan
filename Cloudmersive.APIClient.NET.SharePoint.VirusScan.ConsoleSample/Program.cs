@@ -9,7 +9,7 @@ using Cloudmersive.APIClient.NET.SharePoint.VirusScan.Model;
 
 // ----- Configure these three values before running -----
 const string ApiBasePath = "https://api.cloudmersive.com";
-const string ApiKey      = "29f103b8-79ed-4e41-af4f-be8630bdab3a"; //YOUR_API_KEY_HERE
+const string ApiKey      = "YOUR_API_KEY_HERE"; // YOUR_API_KEY_HERE
 const string FilePath    = @"C:\temp\issue.png";
 // --------------------------------------------------------
 
