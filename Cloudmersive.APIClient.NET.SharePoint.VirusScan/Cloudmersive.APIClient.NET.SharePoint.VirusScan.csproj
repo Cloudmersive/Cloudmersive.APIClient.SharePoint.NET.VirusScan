@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AssemblyName>Cloudmersive.APIClient.NET.SharePoint.VirusScan</AssemblyName>
+    <PackageId>Cloudmersive.APIClient.NET.SharePoint.VirusScan</PackageId>
+    <OutputType>Library</OutputType>
+    <Authors>Cloudmersive LLC</Authors>
+    <Company>Cloudmersive LLC</Company>
+    <AssemblyTitle>Cloudmersive Virus Scan API Client (SharePoint, dependency-free)</AssemblyTitle>
+    <Description>Cloudmersive Virus Scan client for .NET Standard 2.0 with zero NuGet dependencies. Uses HttpClient and DataContractJsonSerializer only. Scan files, URLs, websites, and cloud storage (AWS S3, Azure Blob, GCP Storage, SharePoint Online) for viruses, malware, and a wide range of content threats.</Description>
+    <Copyright>Copyright © 2026 Cloudmersive, LLC.</Copyright>
+    <RootNamespace>Cloudmersive.APIClient.NET.SharePoint.VirusScan</RootNamespace>
+    <Version>1.0.0</Version>
+    <DocumentationFile>bin\$(Configuration)\$(TargetFramework)\Cloudmersive.APIClient.NET.SharePoint.VirusScan.xml</DocumentationFile>
+    <NoWarn>$(NoWarn);1591;1573;1574</NoWarn>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/Cloudmersive/Cloudmersive.APIClient.NET.VirusScan.git</RepositoryUrl>
+    <PackageProjectUrl>https://cloudmersive.com/virus-api</PackageProjectUrl>
+    <PackageIconUrl>https://cloudmersive.com/images/cmsdk.png</PackageIconUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReleaseNotes>Initial release of dependency-free SharePoint virus scan client. Built on HttpClient with no external NuGet packages.</PackageReleaseNotes>
+    <PackageTags>virus scan security malware sharepoint cloudmersive</PackageTags>
+    <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+</Project>

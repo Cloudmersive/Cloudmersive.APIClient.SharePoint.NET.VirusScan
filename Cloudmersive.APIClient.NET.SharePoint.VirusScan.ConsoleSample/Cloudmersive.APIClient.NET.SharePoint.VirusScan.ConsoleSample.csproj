@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>Cloudmersive.APIClient.NET.SharePoint.VirusScan.ConsoleSample</RootNamespace>
+    <AssemblyName>Cloudmersive.APIClient.NET.SharePoint.VirusScan.ConsoleSample</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Cloudmersive.APIClient.NET.SharePoint.VirusScan\Cloudmersive.APIClient.NET.SharePoint.VirusScan.csproj" />
+  </ItemGroup>
+
+</Project>
